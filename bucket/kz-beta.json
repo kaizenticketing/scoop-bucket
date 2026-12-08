@@ -1,12 +1,12 @@
 {
-  "version": "59.0.0-beta.433",
+  "version": "59.0.0-beta.435",
   "description": "The command line for the Kaizen Ticketing management API",
   "homepage": "https://docs.ktckts.com/kz/",
   "license": "Proprietary",
   "architecture": {
     "64bit": {
-      "url": "https://artifactregistry.googleapis.com/download/v1/projects/ticketing-shared/locations/europe-west2/repositories/binaries-public/files/kz-beta:59.0.0-beta.433:kz-59.0.0-beta.433-win-x64.zip:download?alt=media&file=kz-59.0.0-beta.433-win-x64.zip#/kz-59.0.0-beta.433-win-x64.zip",
-      "hash": "c814aec20cf883d690735c3ea9065cf0a4d1caee18cfb7086fae8b2161f1ffa9"
+      "url": "https://artifactregistry.googleapis.com/download/v1/projects/ticketing-shared/locations/europe-west2/repositories/binaries-public/files/kz-beta:59.0.0-beta.435:kz-59.0.0-beta.435-win-x64.zip:download?alt=media&file=kz-59.0.0-beta.435-win-x64.zip#/kz-59.0.0-beta.435-win-x64.zip",
+      "hash": "ce38072e0be13c7d70da2274462eee9cf6837d6d69d0f8852e77cbbcc0f4d215"
     }
   },
   "bin": "kz.exe",
